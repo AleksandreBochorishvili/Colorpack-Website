@@ -3,72 +3,307 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Colorpack makes custom packaging, print, and branding for ideas worth sharing."
+    />
+    <meta name="theme-color" content="#062f4b" />
     <link rel="stylesheet" href="style.css" />
-    <title>Colorpack Website</title>
+    <title>Colorpack — Packaging &amp; Print</title>
   </head>
   <body>
-    <div class="header">
-      <header>
-        <div>
-          <img src="/images/color-pack.png" alt="Colorpack Logo" />
-        </div>
-        <nav>
-          <ul>
-            <li><a href="#">About Us</a></li>
-            <li><a href="#">Services</a></li>
-            <li><a href="#">Gallery</a></li>
-            <li><a href="#">Blogs</a></li>
-          </ul>
-        </nav>
-        <div class="header-right">
-          <div>
-            <div class="language-icon">
-              <a href="#"
-                ><img
-                  src="./images/global-language.png"
-                  width="24"
-                  height="14"
-                  alt="Language Icon"
-              /></a>
-            </div>
-            <p>ENG</p>
+    <main>
+      <section class="hero" id="home">
+        <header class="site-header page-shell">
+          <a class="brand" href="#home" aria-label="Colorpack home">
+            <img src="./images/color-pack.png" alt="Colorpack" />
+          </a>
+          <nav class="site-nav" aria-label="Main navigation">
+            <a href="#about">About Us</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#news">News</a>
+          </nav>
+          <div class="header-actions">
+            <a class="language" href="#home" aria-label="Language: English">
+              <img src="./images/global-language.png" alt="" />
+              <span>ENG</span>
+            </a>
+            <a class="contact-link" href="#contact">
+              <span>Contact us</span>
+              <img src="./images/contact-btn.png" alt="" />
+            </a>
           </div>
-          <div></div>
-          <div class="contact">
-            <p>CONTACT US</p>
-            <div>
-              <a href="#"
-                ><img
-                  src="./images/contact-btn.png"
-                  width="26"
-                  height="26"
-                  alt="Contact Icon"
-              /></a>
-            </div>
-          </div>
-        </div>
-      </header>
-      
-      <div class="header-content">
-        <div><h1>Bringing your vision to life</h1></div>
-        <div>
+        </header>
+        <div class="hero__copy page-shell">
+          <p class="eyebrow">Colorpack creative studio</p>
+          <h1>Bringing Your Vision To Life</h1>
           <p>
-            "Creative visuals and high-quality packaging. At Color Pack, we turn
-            all your ideas into reality.""
+            Creative visuals and high-quality packaging. At Colorpack, we turn
+            all your ideas into reality.
           </p>
+          <a class="button button--small" href="#about">
+            See more <img src="./images/see-more.png" alt="" />
+          </a>
         </div>
-        <div>
-          <button>
-            See More
+        <a class="hero__next" href="#services" aria-label="Explore our services">
+          <span></span>
+        </a>
+      </section>
+
+      <section class="services section-space" id="services">
+        <div class="page-shell">
+          <div class="services__intro">
+            <div class="services__title">
+              <h2>Colorpack Services</h2>
+            </div>
+            <p>
+              We design and produce packaging that gives your product its own
+              character. From choosing the right material to the finishing
+              details, we help bring every idea to life with care.
+            </p>
+          </div>
+          <div class="service-list">
+            <article class="service-card">
+              <span class="service-card__index">01 / PACKAGING</span>
+              <h3>Label</h3>
+              <p>
+                Make every product stand out with custom labels, considered
+                color, and a finish that feels right for your brand.
+              </p>
+              <span class="service-card__mark" aria-hidden="true">↗</span>
+            </article>
+            <article class="service-card">
+              <span class="service-card__index">02 / PACKAGING</span>
+              <h3>Soft packaging</h3>
+              <p>
+                Flexible packaging designed to protect your product and make a
+                memorable first impression.
+              </p>
+              <span class="service-card__mark" aria-hidden="true">↗</span>
+            </article>
+            <article class="service-card">
+              <span class="service-card__index">03 / MATERIALS</span>
+              <h3>Eco-friendly kraft bags</h3>
+              <p>
+                Natural kraft paper bags with custom printing for thoughtful,
+                everyday packaging.
+              </p>
+              <span class="service-card__mark" aria-hidden="true">↗</span>
+            </article>
+            <article class="service-card">
+              <span class="service-card__index">04 / IDENTITY</span>
+              <h3>Design and Branding</h3>
+              <p>
+                Clear, confident visuals that bring your brand together across
+                packaging and print.
+              </p>
+              <span class="service-card__mark" aria-hidden="true">↗</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="print-showcase" aria-label="Colorpack printing in action">
+        <img
+          src="./images/printershop.png"
+          alt="Colorful packaging moving through a printing press"
+          loading="lazy"
+        />
+        <div class="print-showcase__caption">
+          <span>Made with precision</span>
+          <span>01 — 04</span>
+        </div>
+      </section>
+
+      <section class="about section-space" id="about">
+        <div class="page-shell">
+          <div class="about__grid">
+            <div class="stats" aria-label="Colorpack at a glance">
+              <div class="stat">
+                <strong>30<span>+</span></strong>
+                <span>years of experience</span>
+              </div>
+              <div class="stat">
+                <strong>1000<span>+</span></strong>
+                <span>ideas brought to life</span>
+              </div>
+              <div class="stat">
+                <strong>10,000<span>+</span></strong>
+                <span>projects completed</span>
+              </div>
+              <div class="stat">
+                <strong>3000<span>+</span></strong>
+                <span>happy customers</span>
+              </div>
+            </div>
+            <div class="about__copy">
+              <p class="eyebrow">About Colorpack</p>
+              <h2>We make ideas take shape.</h2>
+              <p>
+                Colorpack brings design, packaging, and print together under
+                one roof. We work closely with every client to understand the
+                idea, choose the right materials, and deliver a result made to
+                be remembered.
+              </p>
+              <a class="text-link" href="#contact">
+                Get to know us <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+          <div class="partners">
+            <p class="eyebrow">Our partners</p>
             <img
-              src="./images/see-more.png"
-              width="24"
-              height="24"
-              alt="See More Icon"
+              src="./images/Frame%2011381.png"
+              alt="Colorpack partner brands"
+              loading="lazy"
             />
-          </button>
+          </div>
         </div>
-      </div>
-    </div>
+      </section>
+
+      <section class="gallery section-space" id="gallery">
+        <div class="page-shell">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Our work</p>
+              <h2>Where Ideas Take Shape</h2>
+            </div>
+            <a class="text-link" href="#contact">
+              View our work <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="gallery-grid">
+            <article class="gallery-tile gallery-tile--press">
+              <img src="./images/printershop.png" alt="Printing press at work" loading="lazy" />
+              <span>Sales</span>
+            </article>
+            <article class="gallery-tile gallery-tile--paper">
+              <span class="gallery-tile__art" aria-hidden="true">CP</span>
+              <span>Packaging design</span>
+            </article>
+            <article class="gallery-tile gallery-tile--brand">
+              <span class="gallery-tile__art" aria-hidden="true">Color<br />Studio</span>
+              <span>Brand identity</span>
+            </article>
+            <article class="gallery-tile gallery-tile--labels">
+              <span class="gallery-tile__art" aria-hidden="true">COLOR<br />PACK</span>
+              <span>Labels</span>
+            </article>
+            <article class="gallery-tile gallery-tile--kraft">
+              <span class="gallery-tile__art" aria-hidden="true">made<br />with care</span>
+              <span>Kraft bags</span>
+            </article>
+            <article class="gallery-tile gallery-tile--print">
+              <img src="./images/printershop.png" alt="Printed packaging details" loading="lazy" />
+              <span>Print production</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq section-space" id="faq">
+        <div class="page-shell faq__layout">
+          <div class="faq__heading">
+            <p class="eyebrow">A few helpful details</p>
+            <h2>Frequently asked questions</h2>
+            <p>
+              Need a little more information? Here are a few things people
+              often ask before getting started.
+            </p>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary>What products and packaging can you create?</summary>
+              <p>
+                We work across labels, flexible packaging, kraft bags, design,
+                and branding. Tell us about your idea and we can discuss the
+                right fit.
+              </p>
+            </details>
+            <details>
+              <summary>Can you help me choose materials and finishes?</summary>
+              <p>
+                Yes. We can talk through the materials, colors, and finishing
+                details that support your product and visual direction.
+              </p>
+            </details>
+            <details>
+              <summary>Can I bring my own design?</summary>
+              <p>
+                Absolutely. We can work from your supplied design or help
+                develop the visual direction for your packaging.
+              </p>
+            </details>
+            <details>
+              <summary>How do I start a project?</summary>
+              <p>
+                Share a little about what you need through the contact section
+                and the Colorpack team can help you with the next steps.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer" id="contact">
+        <div class="page-shell">
+          <div class="footer__main">
+            <div class="footer__brand">
+              <a class="brand" href="#home" aria-label="Colorpack home">
+                <img src="./images/color-pack.png" alt="Colorpack" />
+              </a>
+              <p class="eyebrow">Get in touch</p>
+              <p>Have an idea? Tell us what you have in mind.</p>
+              <a class="footer__contact-button" href="mailto:">
+                Contact us <span aria-hidden="true">↗</span>
+              </a>
+              <div class="social-links" aria-label="Social media">
+                <a href="#contact" aria-label="Instagram">ig</a>
+                <a href="#contact" aria-label="Facebook">f</a>
+                <a href="#contact" aria-label="LinkedIn">in</a>
+                <a href="#contact" aria-label="YouTube">▶</a>
+              </div>
+            </div>
+            <div class="footer__contact-info">
+              <p class="eyebrow">Contact</p>
+              <p>Questions, ideas, or a new project — we’d love to hear from you.</p>
+              <ul>
+                <li>Packaging &amp; print</li>
+                <li>Design &amp; branding</li>
+                <li>Custom project enquiries</li>
+              </ul>
+            </div>
+            <div class="map-card" role="img" aria-label="Illustrated map">
+              <span class="map-card__road map-card__road--one"></span>
+              <span class="map-card__road map-card__road--two"></span>
+              <span class="map-card__road map-card__road--three"></span>
+              <span class="map-card__pin">C</span>
+              <span class="map-card__label">Colorpack</span>
+            </div>
+          </div>
+          <section class="news" id="news" aria-labelledby="news-title">
+            <div class="news__heading">
+              <h2 id="news-title">Explore<br />News <span>↗</span></h2>
+              <a href="#gallery">All news <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="news__cards">
+              <a class="news-card news-card--one" href="#gallery" aria-label="Read Colorpack news">
+                <img src="./images/printershop.png" alt="" loading="lazy" />
+                <span>Print that brings ideas to life</span>
+              </a>
+              <a class="news-card news-card--two" href="#services" aria-label="Discover our packaging">
+                <span class="news-card__mock" aria-hidden="true">COLOR<br />PACK</span>
+                <span>Thoughtful packaging details</span>
+              </a>
+            </div>
+          </section>
+          <div class="footer__bottom">
+            <span>© 2026 Colorpack</span>
+            <a href="#home">Back to top ↑</a>
+          </div>
+        </div>
+      </footer>
+    </main>
   </body>
 </html>
