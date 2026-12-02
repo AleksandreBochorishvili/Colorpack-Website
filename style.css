@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #003049;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 8.53px 20px;
+  opacity: 1;
+  color: #fdf5e9;
+  background: rgba(0, 0, 0, 0.2392156863);
+  backdrop-filter: blur(14.1511116028px);
+  border-radius: 25.6px;
+  border: #003049 1px solid;
+}
+header nav > ul,
+header div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header nav > ul {
+  list-style: none;
+}
+header nav > ul li {
+  margin-right: 20px;
+}
+header nav > ul li a {
+  text-decoration: none;
+  color: #fdf5e9;
+  font-family: Mersad;
+  font-weight: 293;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 18.2px;
+  letter-spacing: -0.11px;
+}
+header nav > ul li a:hover {
+  color: #2d8fce;
+}
+
+.header-right {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 22%;
+  gap: 14px;
+}
+
+.header {
+  width: 100%;
+  min-height: 888px;
+  background-image: url("/images/printershop.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding: 20px 140px;
+}
+.header .header-content {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  margin-top: 300px;
+  color: #fdf5e9;
+}
+.header .header-content div button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 180px;
+  height: 34px;
+  gap: 10px;
+  cursor: pointer;
+  border: none;
+  border-radius: 20px;
+}
+.header .header-content div h1 {
+  font-family: Mersad;
+  font-weight: 293;
+  font-style: Regular;
+  font-size: 80px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  text-transform: capitalize;
+}
+.header .header-content div p {
+  width: 984px;
+  height: 86px;
+  opacity: 1;
+  gap: 20px;
+  font-family: Mersad;
+  font-weight: 293;
+  font-style: Regular;
+  font-size: 32px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  text-transform: capitalize;
+}
+
+.contact {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.contact p {
+  font-family: Mersad;
+  font-weight: 293;
+  font-style: Regular;
+  font-size: 16px;
+  letter-spacing: -0.11px;
+  color: #fdf5e9;
+}/*# sourceMappingURL=style.css.map */

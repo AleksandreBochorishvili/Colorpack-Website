@@ -1,0 +1,132 @@
+$primary-color: #fdf5e9;
+$dark-color: #08212f;
+$secondary-color: #2d8fce;
+$third-color: #003049;
+$fourth-color: #1a597b;
+$accent-color: #02a9b1;
+$secondary-accent-color: #e5375d;
+$third-accent-color: #f29c22;
+$fourth-accent-color: #b487bc;
+
+@mixin flex-center {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  // @include flex-center;
+  background: #003049;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  @include flex-center;
+  padding: 8.53px 20px;
+  opacity: 1;
+  color: $primary-color;
+  background: #0000003d;
+  backdrop-filter: blur(14.151111602783203px);
+  border-radius: 25.6px;
+  border: #003049 1px solid;
+  nav > ul,
+  div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  nav > ul {
+    list-style: none;
+    li {
+      margin-right: 20px;
+      a {
+        text-decoration: none;
+        color: $primary-color;
+        font-family: Mersad;
+        font-weight: 293;
+        font-style: Regular;
+        font-size: 16px;
+        line-height: 18.2px;
+        letter-spacing: -0.11px;
+        &:hover {
+          color: $secondary-color;
+        }
+      }
+    }
+  }
+}
+.header-right {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 22%;
+  gap: 14px;
+}
+.header {
+  width: 100%;
+  min-height: 888px;
+  background-image: url("/images/printershop.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding: 20px 140px;
+  .header-content {
+    @include flex-center;
+    margin-top: 300px;
+    color: $primary-color;
+    div {
+      button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 180px;
+        height: 34px;
+        gap: 10px;
+        cursor: pointer;
+        border: none;
+        border-radius: 20px;
+      }
+      h1 {
+        font-family: Mersad;
+        font-weight: 293;
+        font-style: Regular;
+        font-size: 80px;
+        letter-spacing: 0%;
+        vertical-align: middle;
+        text-transform: capitalize;
+      }
+      p {
+        width: 984px;
+        height: 86px;
+        opacity: 1;
+        gap: 20px;
+        font-family: Mersad;
+        font-weight: 293;
+        font-style: Regular;
+        font-size: 32px;
+        letter-spacing: 0%;
+        vertical-align: middle;
+        text-transform: capitalize;
+      }
+    }
+  }
+}
+.contact {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  p {
+    font-family: Mersad;
+    font-weight: 293;
+    font-style: Regular;
+    font-size: 16px;
+    letter-spacing: -0.11px;
+    color: $primary-color;
+  }
+}
