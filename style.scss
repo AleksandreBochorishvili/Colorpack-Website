@@ -20,113 +20,96 @@ $fourth-accent-color: #b487bc;
   box-sizing: border-box;
 }
 body {
-  // @include flex-center;
-  background: #003049;
-}
-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  @include flex-center;
-  padding: 8.53px 20px;
-  opacity: 1;
-  color: $primary-color;
-  background: #0000003d;
-  backdrop-filter: blur(14.151111602783203px);
-  border-radius: 25.6px;
-  border: #003049 1px solid;
-  nav > ul,
-  div {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-  }
-  nav > ul {
-    list-style: none;
-    li {
-      margin-right: 20px;
-      a {
-        text-decoration: none;
-        color: $primary-color;
-        font-family: Mersad;
-        font-weight: 293;
-        font-style: Regular;
-        font-size: 16px;
-        line-height: 18.2px;
-        letter-spacing: -0.11px;
-        &:hover {
-          color: $secondary-color;
-        }
-      }
-    }
-  }
-}
-.header-right {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  width: 22%;
-  gap: 14px;
-}
-.header {
-  width: 100%;
-  min-height: 888px;
-  background-image: url("/images/printershop.png");
+  background: #2D8FCE80;
+  background-image: url(./images/lable.png);
+  background-size: contain;
+  background-position: top left;
   background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
-  padding: 20px 140px;
-  .header-content {
-    @include flex-center;
-    margin-top: 300px;
-    color: $primary-color;
-    div {
-      button {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        width: 180px;
-        height: 34px;
-        gap: 10px;
-        cursor: pointer;
-        border: none;
-        border-radius: 20px;
-      }
-      h1 {
-        font-family: Mersad;
-        font-weight: 293;
-        font-style: Regular;
-        font-size: 80px;
-        letter-spacing: 0%;
-        vertical-align: middle;
-        text-transform: capitalize;
-      }
-      p {
-        width: 984px;
-        height: 86px;
-        opacity: 1;
-        gap: 20px;
-        font-family: Mersad;
-        font-weight: 293;
-        font-style: Regular;
-        font-size: 32px;
-        letter-spacing: 0%;
-        vertical-align: middle;
-        text-transform: capitalize;
-      }
+  background-attachment: scroll;
+}
+.services {
+  // display: flex;
+  // flex-direction: column;
+  @include flex-center;
+  div {
+    h1 {
+      font-family: Mersad;
+      font-weight: 900;
+      font-size: 46px;
+      line-height: 67.2px;
+      color: $primary-color;
+    }
+    .rectangle {
+      width: 241px;
+      height: 8px;
+      background-color: $secondary-color;
+      margin: 20px 0;
+    }
+    p {
+      width: 900px;
+      font-family: Mersad;
+      font-weight: 241;
+      font-size: 24px;
+      line-height: 33.6px;
+      color: $primary-color;
     }
   }
 }
-.contact {
+.image {
+  width: 105%;
+}
+.content {
   display: flex;
-  align-items: center;
-  gap: 10px;
-  p {
-    font-family: Mersad;
-    font-weight: 293;
-    font-style: Regular;
-    font-size: 16px;
-    letter-spacing: -0.11px;
-    color: $primary-color;
+  flex-direction: column;
+  margin-top: 50px;
+  margin-left: 316px;
+}
+.lable {
+  width: 1489.3431454755225px;
+  height: 851.5251498159843px;
+  top: 264.74px;
+  left: -434.61px;
+  angle: -20.83 deg;
+  opacity: 1;
+  background: #2D8FCE80;
+  backdrop-filter: blur(56.900001525878906px)
+
+}
+.services-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 50px;
+}
+.card {
+  width: 100%;
+  height: 300px;
+  padding-top: 45px;
+  padding-left: 75px;
+  background-color: $fourth-color;
+  border-top: 14px solid $secondary-color;
+  box-shadow: 0 -8px 14px rgba(2, 169, 177, 0.8);
+  border-bottom: 14px solid $secondary-color;
+  border-radius: 40px;
+  div {
+    h2 {
+      font-family: Mersad;
+      font-weight: 786;
+      font-style: Extra Bold;
+      font-size: 42px;
+      line-height: 51.83px;
+      letter-spacing: 0%;
+      color: $primary-color;
+    }
+    p {
+      width: 600px;
+      font-family: Mersad;
+      font-weight: 293;
+      font-style: Regular;
+      font-size: 24px;
+      line-height: 30.6px;
+      letter-spacing: 0%;
+      color: $primary-color;
+    }
   }
 }
