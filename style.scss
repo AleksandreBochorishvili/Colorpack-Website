@@ -46,7 +46,7 @@ body {
       margin: 20px 0;
     }
     p {
-      width: 900px;
+      width: min(100%, 900px);
       font-family: Mersad;
       font-weight: 241;
       font-size: 24px;
@@ -988,7 +988,7 @@ a {
 .faq_text {
   display: flex;
   align-items: center;
-  width: 1180px;
+  width: 100%;
   border: 1px solid rgba($ice, 0.1);
 }
 
@@ -1000,7 +1000,7 @@ a {
 
 .faqs {
   position: relative;
-  width: 1180px;
+  width: 100%;
   color: $white;
   font-size: 0.78rem;
   list-style: none;
@@ -1322,4 +1322,436 @@ a {
 .social_icons {
   width: 56px;
   height: 56px;
+}
+
+.mobile-navigation {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .page-shell {
+    width: min(calc(100% - 40px), #{$shell});
+  }
+
+  .services div p {
+    width: auto;
+  }
+
+  .site-header {
+    width: min(calc(100% - 40px), #{$shell});
+    height: auto;
+    min-height: 56px;
+    align-items: center;
+    gap: 16px;
+    padding: 8px 14px;
+  }
+
+  .site-nav {
+    gap: clamp(10px, 2vw, 22px);
+
+    a {
+      font-size: clamp(0.7rem, 1.5vw, 0.9rem);
+    }
+  }
+
+  .header-actions {
+    gap: 10px;
+  }
+
+  .header-actions a,
+  .header-actions a span {
+    font-size: 0.78rem;
+  }
+
+  .parent {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto;
+    gap: 18px;
+  }
+
+  .div1 {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    padding: 24px;
+
+    div h1,
+    div p {
+      width: auto;
+    }
+  }
+
+  .div2,
+  .div3 {
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+
+  .div2 {
+    padding: 28px;
+  }
+
+  .div3 {
+    padding: 24px;
+
+    div {
+      max-width: 100%;
+
+      img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+      }
+    }
+  }
+
+  .gallery {
+    height: auto;
+  }
+
+  .wine-parent {
+    height: auto;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-rows: none;
+    grid-auto-rows: minmax(130px, auto);
+  }
+
+  .wine-parent > div {
+    grid-column: auto;
+    grid-row: auto;
+    grid-column-start: auto;
+    grid-row-start: auto;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .faq_text,
+  .faqs {
+    width: 100%;
+  }
+
+  .footer_main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .news {
+    grid-template-columns: minmax(0, 0.55fr) minmax(0, 1.45fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .page-shell {
+    width: calc(100% - 32px);
+  }
+
+  .section-space {
+    padding-block: 48px;
+  }
+
+  .hero {
+    z-index: 1;
+    min-height: 100svh;
+    overflow: visible;
+    background-position: 55% center;
+  }
+
+  .hero_copy {
+    display: flex;
+    flex: 1;
+    justify-content: flex-end;
+    padding-block: 0 52px;
+
+    h1 {
+      max-width: 420px;
+      font-size: clamp(2rem, 9vw, 2.8rem);
+    }
+
+    > p {
+      max-width: 390px;
+      font-size: 0.9rem;
+    }
+  }
+
+  .site-header {
+    position: relative;
+    z-index: 2;
+    top: auto;
+    left: auto;
+    width: calc(100% - 28px);
+    min-height: 50px;
+    justify-content: space-between;
+    margin-top: 14px;
+    padding: 7px 10px;
+    border-radius: 999px;
+    backdrop-filter: none;
+  }
+
+  .brand img {
+    width: 86px;
+    max-height: 34px;
+  }
+
+  .site-nav {
+    display: none;
+  }
+
+  .mobile-navigation {
+    position: relative;
+    z-index: 101;
+    display: block;
+  }
+
+  .mobile-navigation:not([open]) > .mobile-drawer {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: flex;
+    width: 38px;
+    height: 38px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 4px;
+    border: 1px solid rgba($white, 0.18);
+    border-radius: 50%;
+    background: rgba(#061827, 0.7);
+    color: $white;
+    cursor: pointer;
+    list-style: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &-bar {
+      display: block;
+      width: 14px;
+      height: 1.5px;
+      border-radius: 2px;
+      background: currentColor;
+      transition:
+        transform 180ms ease,
+        opacity 180ms ease;
+    }
+
+    &-label {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+  }
+
+  .mobile-navigation[open] > .menu-toggle {
+    position: fixed;
+    z-index: 103;
+    top: 24px;
+    right: clamp(22px, 7vw, 34px);
+    border-color: transparent;
+    background: transparent;
+
+    .menu-toggle-bar:first-child {
+      transform: translateY(5.5px) rotate(45deg);
+    }
+
+    .menu-toggle-bar:nth-child(2) {
+      opacity: 0;
+    }
+
+    .menu-toggle-bar:nth-child(3) {
+      transform: translateY(-5.5px) rotate(-45deg);
+    }
+  }
+
+  .mobile-drawer {
+    position: fixed;
+    z-index: 102;
+    inset: 0;
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    flex-direction: column;
+    align-items: stretch;
+    gap: clamp(14px, 3.5vh, 24px);
+    overflow-y: auto;
+    padding: 24px clamp(22px, 7vw, 34px);
+    border-right: 1px solid rgba($cyan, 0.3);
+    background:
+      radial-gradient(ellipse at 82% 82%, rgba(#1685b1, 0.28), transparent 36%),
+      linear-gradient(160deg, #041e30, #052d48 68%, #073e60);
+    box-shadow: 12px 0 40px rgba(#001321, 0.36);
+    animation: mobile-drawer-in 280ms ease both;
+
+    > a:not(.mobile-contact-link) {
+      width: fit-content;
+      color: rgba($white, 0.88);
+      font-size: clamp(1.35rem, 6vw, 1.65rem);
+      line-height: 1.3;
+      text-decoration: none;
+    }
+  }
+
+  .mobile-menu-top {
+    display: flex;
+    min-height: 38px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: clamp(22px, 5vh, 40px);
+  }
+
+  .mobile-contact-link {
+    display: inline-flex;
+    width: fit-content;
+    align-items: center;
+    gap: 10px;
+    margin-top: 2px;
+    color: $third-accent-color;
+    font-size: clamp(1.3rem, 5.5vw, 1.6rem);
+    text-decoration: none;
+
+    img {
+      width: 28px;
+      height: 28px;
+    }
+  }
+
+  body:has(.mobile-navigation[open]) {
+    overflow: hidden;
+  }
+
+  @keyframes mobile-drawer-in {
+    from {
+      transform: translateX(-100%);
+    }
+
+    to {
+      transform: translateX(0);
+    }
+  }
+
+  .header-actions {
+    display: none;
+  }
+
+  .services_intro h2,
+  .faq_heading h2 {
+    font-size: clamp(1.7rem, 8vw, 2.3rem);
+  }
+
+  .line {
+    width: min(190px, 60%);
+    height: 5px;
+  }
+
+  .service-card {
+    min-height: 0;
+    padding: 20px;
+    border-top-width: 5px;
+    border-bottom-width: 5px;
+    border-radius: 24px;
+
+    h3 {
+      font-size: 1.2rem;
+    }
+
+    p {
+      max-width: 100%;
+      font-size: 0.88rem;
+    }
+  }
+
+  .parent {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    text-align: left;
+  }
+
+  .div1 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 12px;
+    padding: 20px;
+    border-radius: 24px;
+    font-size: 1.25rem;
+
+    div h1 {
+      font-size: clamp(1.4rem, 7vw, 2rem);
+    }
+
+    div p {
+      font-size: 0.78rem;
+    }
+  }
+
+  .div2,
+  .div3 {
+    padding: 20px;
+    border-radius: 24px;
+    font-size: 0.95rem;
+  }
+
+  .div3 img {
+    max-height: 110px;
+  }
+
+  .wine-parent {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: clamp(105px, 34vw, 150px);
+    gap: 8px;
+  }
+
+  .faq-list {
+    gap: 18px;
+  }
+
+  .faq_text {
+    align-items: flex-start;
+    gap: 12px;
+    padding-block: 12px;
+  }
+
+  .faqs {
+    font-size: 0.88rem;
+    line-height: 1.5;
+  }
+
+  .plus {
+    flex: 0 0 auto;
+    margin-right: 4px;
+  }
+
+  .footer_main {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .footercontactemail {
+    display: flex;
+    max-width: 100%;
+    gap: 8px;
+
+    input {
+      min-width: 0;
+      flex: 1;
+    }
+  }
+
+  .footer-logo {
+    width: 72px;
+    height: 72px;
+  }
+
+  .news {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .news-card--two {
+    min-height: 160px;
+  }
 }
