@@ -100,6 +100,13 @@ a {
 
 .page-shell {
   @include shell;
+  gap: 80px;
+}
+
+.line {
+  width: 241px;
+  height: 8px;
+  background-color: $cyan;
 }
 
 .section-space {
@@ -131,14 +138,13 @@ a {
     inset: 0;
   }
 
-  &__copy {
+  &_copy {
     position: relative;
-    display: flex;
-    flex: 1;
+    // display: flex;
+    // flex: 1;
     flex-direction: column;
-    align-items: flex-start;
-    justify-content: center;
-    padding-block: 100px 80px;
+    // justify-content: center;
+    padding-block: 200px 80px;
 
     h1 {
       max-width: 740px;
@@ -151,16 +157,16 @@ a {
       text-transform: capitalize;
     }
 
-    > p:not(.eyebrow) {
+    > p {
       max-width: 550px;
       margin: 0 0 22px;
       color: rgba($white, 0.88);
-      font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+      font-size: 1.05rem;
       line-height: 1.55;
     }
   }
 
-  &__next {
+  &_next {
     position: absolute;
     right: max(24px, calc((100vw - #{$shell}) / 2));
     bottom: 38px;
@@ -219,7 +225,7 @@ a {
 
   a {
     color: rgba($white, 0.88);
-    font-size: 0.78rem;
+    font-size: 0.98rem;
     text-decoration: none;
     transition: color 160ms ease;
 
@@ -251,9 +257,15 @@ a {
     height: 14px;
     object-fit: cover;
   }
+  span {
+    font-size: 0.94rem;
+  }
 }
 
 .contact-link {
+  span {
+    font-size: 0.94rem;
+  }
   img {
     width: 30px;
     height: 30px;
@@ -262,10 +274,10 @@ a {
 
 .button {
   @extend %round-link;
-  width: 90;
-  height: 22;
+  width: 160px;
+  height: 22px;
   color: $night;
-  background: #FFFFFF;
+  background: #ffffff;
   opacity: 1;
   border-radius: 484.01px;
   padding-top: 3.88px;
@@ -277,7 +289,7 @@ a {
   &--small {
     min-height: 34px;
     padding-inline: 12px;
-    font-size: 0.72rem;
+    font-size: 1.22rem;
 
     img {
       width: 20px;
@@ -298,7 +310,7 @@ a {
     flex-direction: column;
   }
 
-  &__intro {
+  &_intro {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -333,7 +345,8 @@ a {
   flex-direction: column;
   justify-content: center;
   padding: 22px 28px;
-  border: 3px solid #40dafa;
+  border-top: 8px solid $cyan;
+  border-bottom: 8px solid $cyan;
   border-radius: 38px;
   background:
     radial-gradient(ellipse at 42% 45%, rgba(#16a4d0, 0.2), transparent 58%),
@@ -352,7 +365,7 @@ a {
       0 0 25px rgba($cyan, 0.3);
   }
 
-  &__index {
+  &_index {
     margin-bottom: 9px;
     color: rgba($ice, 0.68);
     font-size: 0.58rem;
@@ -362,7 +375,7 @@ a {
   h3 {
     margin: 0 0 7px;
     color: $white;
-    font-size: clamp(1.05rem, 2vw, 1.35rem);
+    font-size: 1.7 rem;
     letter-spacing: -0.02em;
   }
 
@@ -370,11 +383,11 @@ a {
     max-width: 640px;
     margin: 0;
     color: rgba($white, 0.72);
-    font-size: 0.7rem;
+    font-size: 1rem;
     line-height: 1.55;
   }
 
-  &__mark {
+  &_mark {
     position: absolute;
     right: 24px;
     bottom: 20px;
@@ -384,7 +397,7 @@ a {
     transition: opacity 160ms ease;
   }
 
-  &:hover &__mark {
+  &:hover &_mark {
     opacity: 1;
   }
 }
@@ -410,7 +423,7 @@ a {
     inset: 0;
   }
 
-  &__caption {
+  &_caption {
     position: absolute;
     z-index: 1;
     right: max(24px, calc((100vw - #{$shell}) / 2));
@@ -430,14 +443,15 @@ a {
     radial-gradient(ellipse at 85% 50%, rgba(#1286b3, 0.24), transparent 38%),
     linear-gradient(180deg, #073f62, #063452);
 
-  &__grid {
+  &_grid {
     display: grid;
     grid-template-columns: minmax(190px, 0.72fr) 1.28fr;
     gap: 24px;
   }
 
-  &__copy {
+  &_copy {
     @extend %glass-panel;
+    font-size: 1rem;
     padding: clamp(22px, 4vw, 42px);
 
     h2 {
@@ -455,43 +469,68 @@ a {
   }
 }
 
-.stats {
-  @include glass(18px, 12px);
+.parent {
+  @include shell();
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  overflow: hidden;
+  text-align: center;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  gap: 30px;
+  margin-bottom: 30px;
 }
 
-.stat {
+.div1 {
   display: flex;
-  min-height: 108px;
   flex-direction: column;
   justify-content: center;
-  gap: 4px;
-  padding: 14px;
-
-  &:nth-child(odd) {
-    border-right: 1px solid rgba($cyan, 0.2);
-  }
-
-  &:nth-child(-n + 2) {
-    border-bottom: 1px solid rgba($cyan, 0.2);
-  }
-
-  strong {
-    color: $white;
-    font-size: clamp(1.35rem, 2.3vw, 2rem);
-    font-weight: 500;
-    letter-spacing: -0.06em;
-
-    span {
-      color: $cyan;
+  align-items: center;
+  grid-row: span 4 / span 4;
+  font-size: 28px;
+  background: #2d8fce33;
+  background-blend-mode: color-dodge;
+  box-shadow: 0px 0px 24.9px 6px #2d8fce;
+  border-radius: 35px;
+  div {
+    h1 {
+      width: 380px;
+    }
+    p {
+      width: 380px;
+      font-size: 18px;
     }
   }
+}
 
-  > span {
-    color: rgba($white, 0.72);
-    font-size: 0.58rem;
+.div2 {
+  grid-column: span 2 / span 2;
+  grid-row: span 2 / span 2;
+  font-size: 24px;
+  padding: 40px;
+  border-radius: 35px;
+  background: #2d8fce33;
+  background-blend-mode: color-dodge;
+  box-shadow: 0px 0px 24.9px 6px #2d8fce;
+}
+
+.div3 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  grid-column: span 2 / span 2;
+  grid-row: span 2 / span 2;
+  grid-column-start: 2;
+  grid-row-start: 3;
+  background: $night;
+  background-blend-mode: color-dodge;
+  box-shadow: 0px 0px 26.3px 3px #003049;
+  border-radius: 35px;
+  div {
+    max-width: 1440px;
+    width: 100%;
+    img {
+      width: 1400px;
+      height: 120px;
+    }
   }
 }
 
@@ -534,6 +573,7 @@ a {
 }
 
 .gallery {
+  height: 900px;
   background:
     radial-gradient(ellipse at 90% 30%, rgba(#1486b5, 0.2), transparent 35%),
     linear-gradient(180deg, #062f4b, #073e60);
@@ -549,6 +589,129 @@ a {
       @include heading(clamp(1.9rem, 4vw, 3.4rem));
     }
   }
+}
+
+.wine-parent {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: repeat(7, 1fr);
+  height: 600px;
+  opacity: 1;
+  gap: 8px;
+}
+
+.wine-div1 {
+  grid-column: span 2 / span 2;
+  grid-row: span 2 / span 2;
+  top: 77px;
+  left: 1px;
+  border-top-left-radius: 16px;
+  background-image: url(./images/wine.png);
+  background-size: 400px;
+}
+
+.wine-div2 {
+  grid-column: span 2 / span 2;
+  grid-row: span 3 / span 3;
+  grid-column-start: 3;
+  background-image: url(./images/can.png);
+  background-repeat: no-repeat;
+  // background-position: ;
+  background-size: 400px;
+}
+
+.wine-div3 {
+  grid-column: span 2 / span 2;
+  grid-row: span 4 / span 4;
+  grid-column-start: 5;
+  background-image: url(./images/design\ studio.png);
+  background-repeat: no-repeat;
+  // background-position: ;
+  background-size: 400px;
+}
+
+.wine-div4 {
+  grid-column: span 2 / span 2;
+  grid-row: span 2 / span 2;
+  grid-column-start: 7;
+  background-image: url(./images/vodka.png);
+  background-repeat: no-repeat;
+  // background-position: ;
+  background-size: 400px;
+}
+
+.wine-div5 {
+  grid-column: span 2 / span 2;
+  grid-row: span 3 / span 3;
+  grid-row-start: 3;
+  background-image: url(./images/salesagent.png);
+  background-repeat: no-repeat;
+  // background-position: ;
+  background-size: 400px;
+}
+
+.wine-div6 {
+  grid-column: span 2 / span 2;
+  grid-row: span 3 / span 3;
+  grid-column-start: 3;
+  grid-row-start: 4;
+  background-image: url(./images/okiki.png);
+  background-repeat: no-repeat;
+  // background-position: ;
+  background-size: 400px;
+}
+
+.wine-div7 {
+  grid-column: span 2 / span 2;
+  grid-row: span 3 / span 3;
+  grid-column-start: 5;
+  grid-row-start: 5;
+  background-image: url(./images/wive2.png);
+  background-repeat: no-repeat;
+  // background-position: ;
+  background-size: 400px;
+}
+
+.wine-div8 {
+  grid-column: span 2 / span 2;
+  grid-row: span 3 / span 3;
+  grid-column-start: 7;
+  grid-row-start: 3;
+  background-image: url(./images/parrot\ snacks.png);
+  background-repeat: no-repeat;
+  // background-position: ;
+  background-size: 400px;
+}
+
+.wine-div9 {
+  grid-column: span 2 / span 2;
+  grid-row: span 2 / span 2;
+  grid-row-start: 6;
+  background-image: url(./images/wine3.png);
+  background-repeat: no-repeat;
+  // background-position: ;
+  background-size: 400px;
+}
+
+.wine-div10 {
+  grid-column: span 2 / span 2;
+  grid-column-start: 3;
+  grid-row-start: 7;
+  background-image: url(./images/follow\ us\ colorpack.png);
+  background-repeat: no-repeat;
+  // background-position: ;
+  background-size: 400px;
+}
+
+.wine-div11 {
+  grid-column: span 2 / span 2;
+  grid-row: span 2 / span 2;
+  grid-column-start: 7;
+  grid-row-start: 6;
+  background-image: url(./images/water.png);
+  background-repeat: no-repeat;
+  // background-position: ;
+  background-size: 400px;
 }
 
 .gallery-grid {
@@ -589,7 +752,7 @@ a {
     transform: scale(1.06);
   }
 
-  &__art {
+  &_art {
     position: absolute;
     top: 50%;
     left: 50%;
@@ -625,7 +788,7 @@ a {
   &--brand {
     background: linear-gradient(145deg, #dfd6c6, #55758a);
 
-    .gallery-tile__art {
+    .gallery-tile_art {
       transform: translate(-50%, -50%) rotate(5deg);
       background: linear-gradient(140deg, #f8f2e7, #92bdc7);
       color: $night;
@@ -635,7 +798,7 @@ a {
   &--labels {
     background: linear-gradient(135deg, #e5bf74, #f6e5c4);
 
-    .gallery-tile__art {
+    .gallery-tile_art {
       width: 78%;
       height: 45%;
       transform: translate(-50%, -50%) rotate(2deg);
@@ -652,7 +815,7 @@ a {
   &--kraft {
     background: linear-gradient(135deg, #9b653d, #e5c495);
 
-    .gallery-tile__art {
+    .gallery-tile_art {
       width: 55%;
       height: 76%;
       transform: translate(-50%, -50%) rotate(-4deg);
@@ -672,13 +835,12 @@ a {
     radial-gradient(ellipse at 10% 75%, rgba(#0c719b, 0.22), transparent 36%),
     linear-gradient(180deg, #073d5e, #052d49);
 
-  &__layout {
-    display: grid;
-    grid-template-columns: 0.8fr 1.2fr;
-    gap: 64px;
+  &_layout {
+    display: flex;
+    flex-direction: column;
   }
 
-  &__heading {
+  &_heading {
     h2 {
       @include heading(clamp(1.8rem, 3.6vw, 3rem));
       margin-bottom: 14px;
@@ -695,49 +857,38 @@ a {
 }
 
 .faq-list {
-  details {
-    border-bottom: 1px solid rgba($ice, 0.24);
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
 
-    &:first-child {
-      border-top: 1px solid rgba($ice, 0.24);
-    }
-
-    &[open] summary::after {
-      transform: rotate(45deg);
-      color: $cyan;
-    }
-
-    p {
-      max-width: 680px;
-      margin: -2px 32px 16px 0;
-      color: $muted;
-      font-size: 0.73rem;
-      line-height: 1.65;
-    }
+  > p {
+    max-width: 680px;
+    margin: -2px 32px 16px 0;
+    color: $muted;
+    font-size: 0.73rem;
+    line-height: 1.65;
   }
+}
 
-  summary {
-    position: relative;
-    padding: 17px 34px 17px 0;
-    color: $white;
-    cursor: pointer;
-    font-size: 0.78rem;
-    list-style: none;
+.faq_text {
+  display: flex;
+  align-items: center;
+  width: 1180px;
+  border: 1px solid rgba($ice, 0.1);
+}
 
-    &::-webkit-details-marker {
-      display: none;
-    }
+.plus {
+  display: flex;
+  justify-content: center;
+  margin-right: 20px;
+}
 
-    &::after {
-      position: absolute;
-      top: 14px;
-      right: 3px;
-      color: rgba($white, 0.75);
-      content: "+";
-      font-size: 1.2rem;
-      transition: transform 160ms ease;
-    }
-  }
+.faqs {
+  position: relative;
+  width: 1180px;
+  color: $white;
+  font-size: 0.78rem;
+  list-style: none;
 }
 
 .footer {
@@ -748,16 +899,17 @@ a {
     radial-gradient(ellipse at 80% 8%, rgba(#168cb5, 0.35), transparent 34%),
     linear-gradient(180deg, #07547a, #052d48 75%);
 
-  &__main {
+  &_main {
     display: grid;
     grid-template-columns: 0.95fr 0.95fr 1.2fr;
     gap: 28px;
     padding-bottom: 50px;
   }
 
-  &__brand,
-  &__contact-info {
+  &_brand,
+  &_contact-info {
     .eyebrow {
+      font-size: 30px;
       margin-top: 24px;
     }
 
@@ -770,14 +922,14 @@ a {
     }
   }
 
-  &__contact-button {
+  &_contact-button {
     @extend %round-link;
     min-height: 32px;
     padding-inline: 12px;
     font-size: 0.68rem;
   }
 
-  &__contact-info {
+  &_contact-info {
     ul {
       display: grid;
       gap: 8px;
@@ -795,7 +947,7 @@ a {
     }
   }
 
-  &__bottom {
+  &_bottom {
     display: flex;
     justify-content: space-between;
     gap: 20px;
@@ -853,7 +1005,7 @@ a {
     ),
     #d8e6ce;
 
-  &__road {
+  &_road {
     position: absolute;
     height: 9px;
     transform: rotate(-24deg);
@@ -883,7 +1035,7 @@ a {
     }
   }
 
-  &__pin {
+  &_pin {
     position: absolute;
     top: 44%;
     left: 54%;
@@ -904,7 +1056,7 @@ a {
     }
   }
 
-  &__label {
+  &_label {
     position: absolute;
     top: 70%;
     left: 60%;
@@ -923,7 +1075,7 @@ a {
   gap: 32px;
   padding-block: 4px 38px;
 
-  &__heading {
+  &_heading {
     h2 {
       margin: 0;
       color: $cyan;
@@ -935,9 +1087,10 @@ a {
     }
 
     h2 span {
-      display: inline-block;
-      transform: rotate(45deg);
-      font-size: 0.8em;
+      border: 1px $cyan solid;
+      padding: 0 5px;
+      border-radius: 999px;
+      font-size: 1.0em;
     }
 
     > a {
@@ -949,7 +1102,7 @@ a {
     }
   }
 
-  &__cards {
+  &_cards {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 10px;
@@ -989,7 +1142,7 @@ a {
     inset: 0;
   }
 
-  &__mock {
+  &_mock {
     position: absolute;
     top: 20%;
     left: 50%;
@@ -1012,6 +1165,50 @@ a {
   }
 }
 
+.footercontactemail {
+  input {
+    width: 396;
+    height: 40;
+    opacity: 1;
+    width: 296;
+    height: 40;
+    border-radius: 16px;
+    opacity: 1;
+    gap: 10px;
+    padding-top: 10px;
+    padding-right: 16px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    background: #022639;
+    border: none;
+  }
+
+  button {
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 16px;
+    opacity: 1;
+    border: none;
+    background: #022639;
+  }
+}
+
+.footer-logo {
+  display: flex;
+  width: 100px;
+  height: 100px;
+  cursor: pointer;
+  background-image: url(./images/c.png);
+  background-repeat: no-repeat;
+  background-position: -60px;
+}
+
+.social_icons {
+  width: 56px;
+  height: 56px;
+}
+
 @media (min-width: 900px) {
   .service-card {
     min-height: 190px;
@@ -1032,7 +1229,7 @@ a {
     min-height: min(590px, 100svh);
     background-position: 55% center;
 
-    &__copy {
+    &_copy {
       padding-block: 65px 80px;
 
       h1 {
@@ -1046,7 +1243,7 @@ a {
       }
     }
 
-    &__next {
+    &_next {
       right: 18px;
       bottom: 20px;
       width: 32px;
@@ -1093,7 +1290,7 @@ a {
     height: 11px;
   }
 
-  .services__intro {
+  .services_intro {
     gap: 12px;
     margin-bottom: 18px;
 
@@ -1112,7 +1309,7 @@ a {
     padding: 15px 17px;
     border-radius: 30px;
 
-    &__index {
+    &_index {
       margin-bottom: 6px;
       font-size: 0.48rem;
     }
@@ -1133,7 +1330,7 @@ a {
     height: 210px;
   }
 
-  .about__grid {
+  .about_grid {
     grid-template-columns: 0.38fr 1fr;
     gap: 9px;
   }
@@ -1166,7 +1363,7 @@ a {
     }
   }
 
-  .about__copy {
+  .about_copy {
     padding: 15px;
     border-radius: 15px;
 
@@ -1230,17 +1427,17 @@ a {
       font-size: 0.43rem;
     }
 
-    &__art {
+    &_art {
       font-size: 0.85rem;
     }
   }
 
-  .faq__layout {
+  .faq_layout {
     grid-template-columns: 1fr;
     gap: 20px;
   }
 
-  .faq__heading {
+  .faq_heading {
     h2 {
       max-width: 350px;
       font-size: 1.9rem;
@@ -1265,14 +1462,14 @@ a {
   .footer {
     padding-top: 34px;
 
-    &__main {
+    &_main {
       grid-template-columns: 1fr 1fr;
       gap: 14px;
       padding-bottom: 30px;
     }
 
-    &__brand,
-    &__contact-info {
+    &_brand,
+    &_contact-info {
       > p:not(.eyebrow) {
         font-size: 0.58rem;
       }
@@ -1283,12 +1480,12 @@ a {
       }
     }
 
-    &__contact-info ul {
+    &_contact-info ul {
       gap: 6px;
       font-size: 0.53rem;
     }
 
-    &__bottom {
+    &_bottom {
       padding-block: 13px;
       font-size: 0.52rem;
     }
@@ -1304,12 +1501,12 @@ a {
     gap: 12px;
     padding-bottom: 25px;
 
-    &__heading h2 {
+    &_heading h2 {
       font-size: 1.35rem;
     }
   }
 
-  .news__cards {
+  .news_cards {
     gap: 6px;
   }
 
@@ -1322,7 +1519,7 @@ a {
       font-size: 0.46rem;
     }
 
-    &__mock {
+    &_mock {
       font-size: 0.6rem;
     }
   }
