@@ -1294,13 +1294,21 @@ a {
   .menu-toggle::-webkit-details-marker {
     display: none;
   }
-  .menu-toggle span {
+  .menu-toggle-bar {
     display: block;
     width: 14px;
     height: 1.5px;
     border-radius: 2px;
     background: currentColor;
     transition: transform 180ms ease, opacity 180ms ease;
+  }
+  .menu-toggle-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
   .mobile-navigation[open] > .menu-toggle {
     position: fixed;
@@ -1310,13 +1318,13 @@ a {
     border-color: transparent;
     background: transparent;
   }
-  .mobile-navigation[open] > .menu-toggle span:first-child {
+  .mobile-navigation[open] > .menu-toggle .menu-toggle-bar:first-child {
     transform: translateY(5.5px) rotate(45deg);
   }
-  .mobile-navigation[open] > .menu-toggle span:nth-child(2) {
+  .mobile-navigation[open] > .menu-toggle .menu-toggle-bar:nth-child(2) {
     opacity: 0;
   }
-  .mobile-navigation[open] > .menu-toggle span:last-child {
+  .mobile-navigation[open] > .menu-toggle .menu-toggle-bar:nth-child(3) {
     transform: translateY(-5.5px) rotate(-45deg);
   }
   .mobile-drawer {
