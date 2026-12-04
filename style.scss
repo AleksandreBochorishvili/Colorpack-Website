@@ -252,7 +252,7 @@ a {
     inset: 0;
   }
 
-  &_copy {
+  &-copy {
     position: relative;
     // display: flex;
     // flex: 1;
@@ -280,7 +280,7 @@ a {
     }
   }
 
-  &_next {
+  &-next {
     position: absolute;
     right: max(24px, calc((100vw - #{$shell}) / 2));
     bottom: 38px;
@@ -426,7 +426,7 @@ a {
     overflow: visible;
   }
 
-  &_intro {
+  &-intro {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -518,7 +518,7 @@ a {
       0 0 25px rgba($cyan, 0.3);
   }
 
-  &_index {
+  &-index {
     margin-bottom: 9px;
     color: rgba($ice, 0.68);
     font-size: 0.58rem;
@@ -540,7 +540,7 @@ a {
     line-height: 1.55;
   }
 
-  &_mark {
+  &-mark {
     position: absolute;
     right: 24px;
     bottom: 20px;
@@ -550,7 +550,7 @@ a {
     transition: opacity 160ms ease;
   }
 
-  &:hover &_mark {
+  &:hover &-mark {
     opacity: 1;
   }
 }
@@ -576,7 +576,7 @@ a {
     inset: 0;
   }
 
-  &_caption {
+  &-caption {
     position: absolute;
     z-index: 1;
     right: max(24px, calc((100vw - #{$shell}) / 2));
@@ -596,13 +596,13 @@ a {
     radial-gradient(ellipse at 85% 50%, rgba(#1286b3, 0.24), transparent 38%),
     linear-gradient(180deg, #073f62, #063452);
 
-  &_grid {
+  &-grid {
     display: grid;
     grid-template-columns: minmax(190px, 0.72fr) 1.28fr;
     gap: 24px;
   }
 
-  &_copy {
+  &-copy {
     @extend %glass-panel;
     font-size: 1rem;
     padding: clamp(22px, 4vw, 42px);
@@ -905,7 +905,7 @@ a {
     transform: scale(1.06);
   }
 
-  &_art {
+  &-art {
     position: absolute;
     top: 50%;
     left: 50%;
@@ -941,7 +941,7 @@ a {
   &--brand {
     background: linear-gradient(145deg, #dfd6c6, #55758a);
 
-    .gallery-tile_art {
+    .gallery-tile-art {
       transform: translate(-50%, -50%) rotate(5deg);
       background: linear-gradient(140deg, #f8f2e7, #92bdc7);
       color: $night;
@@ -951,7 +951,7 @@ a {
   &--labels {
     background: linear-gradient(135deg, #e5bf74, #f6e5c4);
 
-    .gallery-tile_art {
+    .gallery-tile-art {
       width: 78%;
       height: 45%;
       transform: translate(-50%, -50%) rotate(2deg);
@@ -968,7 +968,7 @@ a {
   &--kraft {
     background: linear-gradient(135deg, #9b653d, #e5c495);
 
-    .gallery-tile_art {
+    .gallery-tile-art {
       width: 55%;
       height: 76%;
       transform: translate(-50%, -50%) rotate(-4deg);
@@ -988,12 +988,12 @@ a {
     radial-gradient(ellipse at 10% 75%, rgba(#0c719b, 0.22), transparent 36%),
     linear-gradient(180deg, #073d5e, #052d49);
 
-  &_layout {
+  &-layout {
     display: flex;
     flex-direction: column;
   }
 
-  &_heading {
+  &-heading {
     h2 {
       @include heading(clamp(1.8rem, 3.6vw, 3rem));
       margin-bottom: 14px;
@@ -1023,7 +1023,7 @@ a {
   }
 }
 
-.faq_text {
+.faq-text {
   display: flex;
   align-items: center;
   width: 100%;
@@ -1052,15 +1052,15 @@ a {
     radial-gradient(ellipse at 80% 8%, rgba(#168cb5, 0.35), transparent 34%),
     linear-gradient(180deg, #07547a, #052d48 75%);
 
-  &_main {
+  &-main {
     display: grid;
     grid-template-columns: 0.95fr 0.95fr 1.2fr;
     gap: 28px;
     padding-bottom: 50px;
   }
 
-  &_brand,
-  &_contact-info {
+  &-brand,
+  &-contact-info {
     .eyebrow {
       font-size: 30px;
       margin-top: 24px;
@@ -1075,14 +1075,14 @@ a {
     }
   }
 
-  &_contact-button {
+  &-contact-button {
     @extend %round-link;
     min-height: 32px;
     padding-inline: 12px;
     font-size: 0.68rem;
   }
 
-  &_contact-info {
+  &-contact-info {
     ul {
       display: grid;
       gap: 8px;
@@ -1100,7 +1100,7 @@ a {
     }
   }
 
-  &_bottom {
+  &-bottom {
     display: flex;
     justify-content: space-between;
     gap: 20px;
@@ -1158,7 +1158,7 @@ a {
     ),
     #d8e6ce;
 
-  &_road {
+  &-road {
     position: absolute;
     height: 9px;
     transform: rotate(-24deg);
@@ -1188,7 +1188,7 @@ a {
     }
   }
 
-  &_pin {
+  &-pin {
     position: absolute;
     top: 44%;
     left: 54%;
@@ -1209,7 +1209,7 @@ a {
     }
   }
 
-  &_label {
+  &-label {
     position: absolute;
     top: 70%;
     left: 60%;
@@ -1228,7 +1228,7 @@ a {
   gap: 32px;
   padding-block: 4px 38px;
 
-  &_heading {
+  &-heading {
     h2 {
       margin: 0;
       color: $cyan;
@@ -1255,7 +1255,7 @@ a {
     }
   }
 
-  &_cards {
+  &-cards {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 10px;
@@ -1295,7 +1295,7 @@ a {
     inset: 0;
   }
 
-  &_mock {
+  &-mock {
     position: absolute;
     top: 20%;
     left: 50%;
@@ -1357,7 +1357,7 @@ a {
   background-position: -60px;
 }
 
-.social_icons {
+.social-icons {
   width: 56px;
   height: 56px;
 }
@@ -1474,12 +1474,12 @@ a {
     background-position: center;
   }
 
-  .faq_text,
+  .faq-text,
   .faqs {
     width: 100%;
   }
 
-  .footer_main {
+  .footer-main {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -1504,7 +1504,7 @@ a {
     background-position: 55% center;
   }
 
-  .hero_copy {
+  .hero-copy {
     display: flex;
     flex: 1;
     justify-content: flex-end;
@@ -1686,8 +1686,8 @@ a {
     display: none;
   }
 
-  .services_intro h2,
-  .faq_heading h2 {
+  .services-intro h2,
+  .faq-heading h2 {
     font-size: clamp(1.7rem, 8vw, 2.3rem);
   }
 
@@ -1765,7 +1765,7 @@ a {
     gap: 18px;
   }
 
-  .faq_text {
+  .faq-text {
     align-items: flex-start;
     gap: 12px;
     padding-block: 12px;
@@ -1781,7 +1781,7 @@ a {
     margin-right: 4px;
   }
 
-  .footer_main {
+  .footer-main {
     grid-template-columns: minmax(0, 1fr);
     gap: 28px;
   }
