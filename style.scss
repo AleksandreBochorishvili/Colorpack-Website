@@ -7,111 +7,6 @@ $accent-color: #02a9b1;
 $secondary-accent-color: #e5375d;
 $third-accent-color: #f29c22;
 $fourth-accent-color: #b487bc;
-
-@mixin flex-center {
-  max-width: 1440px;
-  width: 100%;
-  margin: 0 auto;
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-body {
-  background: #2D8FCE80;
-  background-image: url(./images/lable.png);
-  background-size: contain;
-  background-position: top left;
-  background-repeat: no-repeat;
-  background-attachment: scroll;
-}
-.services {
-  // display: flex;
-  // flex-direction: column;
-  @include flex-center;
-  div {
-    h1 {
-      font-family: Mersad;
-      font-weight: 900;
-      font-size: 46px;
-      line-height: 67.2px;
-      color: $primary-color;
-    }
-    .rectangle {
-      width: 241px;
-      height: 8px;
-      background-color: $secondary-color;
-      margin: 20px 0;
-    }
-    p {
-      width: min(100%, 900px);
-      font-family: Mersad;
-      font-weight: 241;
-      font-size: 24px;
-      line-height: 33.6px;
-      color: $primary-color;
-    }
-  }
-}
-.image {
-  width: 105%;
-}
-.content {
-  display: flex;
-  flex-direction: column;
-  margin-top: 50px;
-  margin-left: 316px;
-}
-.lable {
-  width: 1489.3431454755225px;
-  height: 851.5251498159843px;
-  top: 264.74px;
-  left: -434.61px;
-  opacity: 1;
-  background: #2D8FCE80;
-  backdrop-filter: blur(56.900001525878906px)
-
-}
-.services-cards {
-  display: flex;
-  flex-direction: column;
-  gap: 30px;
-  margin-top: 50px;
-}
-.card {
-  width: 100%;
-  height: 300px;
-  padding-top: 45px;
-  padding-left: 75px;
-  background-color: $fourth-color;
-  border-top: 14px solid $secondary-color;
-  box-shadow: 0 -8px 14px rgba(2, 169, 177, 0.8);
-  border-bottom: 14px solid $secondary-color;
-  border-radius: 40px;
-  div {
-    h2 {
-      font-family: Mersad;
-      font-weight: 786;
-      font-style: Extra Bold;
-      font-size: 42px;
-      line-height: 51.83px;
-      letter-spacing: 0%;
-      color: $primary-color;
-    }
-    p {
-      width: 600px;
-      font-family: Mersad;
-      font-weight: 293;
-      font-style: Regular;
-      font-size: 24px;
-      line-height: 30.6px;
-      letter-spacing: 0%;
-      color: $primary-color;
-    }
-  }
-}
 $night: #052d48;
 $deep-blue: #073f63;
 $ocean: #0c638d;
@@ -143,6 +38,12 @@ $shell: 1180px;
   font-weight: 700;
   letter-spacing: -0.055em;
   line-height: 1.04;
+}
+
+@mixin flex-center {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
 }
 
 %eyebrow {
@@ -185,6 +86,8 @@ $shell: 1180px;
 }
 
 * {
+  padding: 0;
+  margin: 0;
   box-sizing: border-box;
 }
 
@@ -195,13 +98,19 @@ html {
 body {
   margin: 0;
   overflow-x: clip;
-  background:
-    radial-gradient(ellipse at 86% 44%, rgba(#1685b1, 0.37), transparent 28%),
-    radial-gradient(ellipse at 9% 75%, rgba(#0b6795, 0.35), transparent 33%),
-    linear-gradient(180deg, #041b2d, $night 46%, #06496f 100%);
   color: $white;
   font-family: Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
+  background-image: ;
+  // background-size: contain;
+  background-position: top left;
+  background-repeat: no-repeat;
+  // background-attachment: scroll;
+  background:
+    radial-gradient(ellipse at 86% 44%, rgba(#1685b1, 0.37), transparent 28%),
+    radial-gradient(ellipse at 9% 75%, rgba(#0b6795, 0.35), transparent 33%),
+    linear-gradient(180deg, #041b2d, $night 46%, #06496f 100%) url(./images/lable.png);
+  
 }
 
 img {
@@ -210,6 +119,91 @@ img {
 
 a {
   color: inherit;
+}
+
+.services {
+  display: flex;
+  flex-direction: column;
+  @include flex-center;
+  div {
+    h1 {
+      font-family: Mersad;
+      font-weight: 900;
+      font-size: 46px;
+      line-height: 67.2px;
+      color: $primary-color;
+    }
+    .rectangle {
+      width: 241px;
+      height: 8px;
+      background-color: $secondary-color;
+      margin: 20px 0;
+    }
+    p {
+      width: min(100%, 900px);
+      font-family: Mersad;
+      font-weight: 241;
+      font-size: 24px;
+      line-height: 33.6px;
+      color: $primary-color;
+    }
+  }
+}
+.image {
+  width: 105%;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  margin-top: 50px;
+  margin-left: 316px;
+}
+.lable {
+  width: 1489.3431454755225px;
+  height: 851.5251498159843px;
+  top: 264.74px;
+  left: -434.61px;
+  opacity: 1;
+  background: #2d8fce80;
+  backdrop-filter: blur(56.900001525878906px);
+}
+.services-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 50px;
+}
+.card {
+  width: 100%;
+  height: 300px;
+  padding-top: 45px;
+  padding-left: 75px;
+  background-color: $fourth-color;
+  border-top: 14px solid $secondary-color;
+  box-shadow: 0 -8px 14px rgba(2, 169, 177, 0.8);
+  border-bottom: 14px solid $secondary-color;
+  border-radius: 40px;
+  div {
+    h2 {
+      font-family: Mersad;
+      font-weight: 786;
+      font-style: Extra Bold;
+      font-size: 42px;
+      line-height: 51.83px;
+      letter-spacing: 0%;
+      color: $primary-color;
+    }
+    p {
+      width: 600px;
+      font-family: Mersad;
+      font-weight: 293;
+      font-style: Regular;
+      font-size: 24px;
+      line-height: 30.6px;
+      letter-spacing: 0%;
+      color: $primary-color;
+    }
+  }
 }
 
 .page-shell {
@@ -416,9 +410,6 @@ a {
 .services {
   position: relative;
   overflow: visible;
-  background:
-    radial-gradient(ellipse at 4% 55%, rgba(#0879a7, 0.22), transparent 40%),
-    linear-gradient(180deg, #073654, #052e49);
 
   > .page-shell {
     display: flex;
@@ -478,8 +469,7 @@ a {
   border-radius: 38px;
   background:
     radial-gradient(ellipse at 42% 45%, rgba(#16a4d0, 0.2), transparent 58%),
-    linear-gradient(135deg, rgba(#0c6a93, 0.72), rgba(#062e4c, 0.84)),
-    #062e4c;
+    linear-gradient(135deg, rgba(#0c6a93, 0.72), rgba(#062e4c, 0.84)), #062e4c;
   box-shadow:
     inset 0 0 22px rgba(#1aafd2, 0.26),
     0 0 12px rgba($cyan, 0.12);
@@ -494,8 +484,7 @@ a {
 
   &:nth-child(3) {
     top: calc(
-      var(--service-stack-top) +
-        var(--service-stack-offset) +
+      var(--service-stack-top) + var(--service-stack-offset) +
         var(--service-stack-offset)
     );
     z-index: 3;
@@ -503,10 +492,8 @@ a {
 
   &:nth-child(4) {
     top: calc(
-      var(--service-stack-top) +
-        var(--service-stack-offset) +
-        var(--service-stack-offset) +
-        var(--service-stack-offset)
+      var(--service-stack-top) + var(--service-stack-offset) +
+        var(--service-stack-offset) + var(--service-stack-offset)
     );
     z-index: 4;
   }
@@ -572,8 +559,6 @@ a {
   &::after {
     position: absolute;
     background: linear-gradient(0deg, rgba($night, 0.65), transparent 40%);
-    content: "";
-    inset: 0;
   }
 
   &-caption {
@@ -1243,7 +1228,7 @@ a {
       border: 1px $cyan solid;
       padding: 0 5px;
       border-radius: 999px;
-      font-size: 1.0em;
+      font-size: 1em;
     }
 
     > a {
